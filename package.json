@@ -1,0 +1,41 @@
+{
+  "name": "caicli",
+  "version": "0.1.0",
+  "description": "Unofficial command-line client for character.ai",
+  "type": "module",
+  "bin": {
+    "cai": "build/cai.js"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit",
+    "start": "node --enable-source-maps build/cai.js",
+    "dev": "tsx src/cli.ts",
+    "preview": "tsx src/tui/preview.tsx",
+    "test": "tsx test/multiturn.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "ink": "^5.2.1",
+    "react": "^18.3.1",
+    "string-width": "^7.2.0",
+    "wrap-ansi": "^9.0.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.32",
+    "@types/ws": "^8.5.13",
+    "esbuild": "^0.28.2",
+    "picocolors": "^1.1.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.2"
+  },
+  "files": [
+    "build/*.js",
+    "build/*.js.map"
+  ]
+}

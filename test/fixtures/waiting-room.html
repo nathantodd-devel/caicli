@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<!-- saved from url=(0021)https://character.ai/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Waiting Room powered by Cloudflare</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style type="text/css">
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body,
+      #wrapper {
+        padding: 0;
+        margin: 0;
+        height: 100%;
+      }
+
+      #wrapper {
+        display: table;
+        width: 100%;
+      }
+
+      main,
+      footer {
+        display: block;
+        display: table-row;
+      }
+
+      body {
+        font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI',
+          Roboto, Oxygen, Ubuntu, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 16px;
+        margin: 0;
+        padding: 0;
+      }
+
+      main .content-container {
+        max-width: 1024px;
+      }
+
+      .center {
+        height: 100%;
+        display: flex;
+        align-items: center;
+      }
+
+      .content-container {
+        width: 100%;
+        min-width: 400px;
+        margin: 0 auto;
+        padding: 32px 64px;
+        display: flex;
+      }
+
+      @media (max-width: 900px) {
+        .content-container {
+          display: block;
+        }
+      }
+
+      main .content-container section {
+        flex: 1 0 0;
+        display: flex;
+        flex-direction: column;
+      }
+
+      footer {
+        height: 100px;
+        background: #138eed;
+        color: white;
+        font-size: 12px;
+      }
+
+      footer .content-container {
+        justify-content: space-between;
+      }
+
+      p {
+        line-height: 1.5;
+        max-width: 34rem;
+      }
+
+      h1 {
+        font-size: 32px;
+        margin: 0 0 32px 0;
+      }
+
+      h2 {
+        font-size: 20px;
+        margin: 0 0 20px 0;
+      }
+
+      .button {
+        width: 100%;
+        padding: 10px 30px;
+        color: white;
+        font-size: 20px;
+        border-radius: 16px;
+        cursor: pointer;
+        margin-top: 16px;
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold; /* Ensures bold text */
+      }
+
+      .black-button {
+        background-color: #000000;
+      }
+
+      .blue-button {
+        background-color: #056dff;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="wrapper">
+      <main>
+        <div class="center">
+          <section class="content-container">
+            <section>
+              <img src="./Waiting Room powered by Cloudflare_files/logo-light-bg.png" alt="logo" style="max-width: 400px; margin-left: -34px">
+              <br>
+              <h1>You are now in line.<br>Thanks for your patience.</h1>
+              
+            </section>
+            <section>
+              <h2>Your estimated wait time is 2 minutes...</h2>
+              <div id="cai-plus-buttons">
+                <!-- Buttons will be dynamically inserted here -->
+              </div>
+              <p>
+                We are experiencing a high volume of traffic and using a virtual
+                queue to limit the number of users on Character.AI at the same
+                time.
+              </p>
+              <p>Your Characters will be waiting for you when it's your turn!</p>
+              <p>
+                <strong>This page will automatically refresh. Please do not close
+                  your browser.</strong>
+              </p>
+              <p>
+                <strong>Last updated <span id="last-updated">8:44:20 PM</span></strong>
+              </p>
+            </section>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script>
+      // Control variable to show/hide the buttons
+      const showCaiPlusButtons = false; // Set to false to hide the buttons
+
+      // Dynamically update the UI based on the variable
+      const caiPlusButtonsContainer = document.getElementById('cai-plus-buttons');
+
+      if (showCaiPlusButtons) {
+        caiPlusButtonsContainer.innerHTML = `
+          <a href="https://plus.character.ai" class="button black-button">
+            c.ai+ user? Click here to skip the line!
+          </a>
+          <a href="https://plus.character.ai" target="_blank" class="button blue-button">
+            Get c.ai+
+          </a>
+        `;
+      }
+
+      // Update last updated time
+      const date = new Date();
+      document.getElementById('last-updated').innerText = date.toLocaleTimeString();
+    </script>
+
+
+</body></html>
